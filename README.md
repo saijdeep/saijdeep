@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**saijdeep/saijdeep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Saijdeep kour 
 
-Here are some ideas to get you started:
+💻 *Full-Stack Developer | MERN Stack Enthusiast*  
+🚀 Passionate about building scalable, responsive, and user-friendly web applications.  
+🌱 Always exploring new technologies and improving my coding skills.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 *Tech Stack*  
+*Frontend:* HTML5, CSS3, JavaScript, React.js, Bootstrap, Tailwind CSS  
+*Backend:* Node.js, Express.js  
+*Database:* MongoDB  
+*Tools & Platforms:* Git, GitHub, VS Code, Postman  
+
+---
+
+## 🌐 *Connect With Me*  
+📧 *Email:*saijdeepkaur@gmail.com  
+💼 [LinkedIn](www.linkedin.com/in/saijdeep-kaur-623b65278)  
+
+---
+
+⭐ "Code is like humor. When you have to explain it, it’s bad."
